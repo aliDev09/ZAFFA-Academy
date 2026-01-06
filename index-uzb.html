@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZAFFA Uzb</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="./libs/bootstrap.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <!-- Header - START -->
+    <div class="wrapper">
+        <div class="content">
+            <header>
+                <!-- Header - NAV -->
+                <nav>
+                    <div class="header__info d-flex justify-content-between align-items-center container">
+                        <img src="./img/Zaffa_logo.png" alt="Logo" class="zaffa__logo">
+
+                        <div class="dropdown">
+                            <button class="btn btn-primary dropdown-toggle" type="button" id="dropdownMenuButton"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                <img src="./img/Uzb Logo.png" width="30" height="26" alt="Uzb"
+                                    style="margin-right: 10px; border-radius: 10px;" class="dropdown-item-logo">O'ZB
+                            </button>
+
+                            <ul class="dropdown-menu header__list" aria-labelledby="dropdownMenuButton">
+                                <li><a class="dropdown-item" href="#"><img src="./img/Uzb Logo.png" alt="Uzb"
+                                            class="dropdown-item-logo">O'ZB</a></li>
+                                <li><a class="dropdown-item" href="./index-rus.html"><img src="./img/Rus.png" alt="Rus"
+                                            class="dropdown-item-logo">RUS</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+                <!-- Header - NAV -->
+
+                <!-- Header - Content -->
+                <div class="header__content container">
+                    <!-- Header - Texts -->
+                    <div class="header__texts">
+                        <div class="header__line"></div>
+                        <h1 class="header__title title1">
+                            Kelajak veb-saytlarini yaratishni bugun boshlang!
+                        </h1>
+
+                        <p class="header__text">
+                            Kelajak veb-saytlarini yaratishni bugun boshlang! Front-end ishlab chiqishni o'rganing va
+                            keyingi avlod veb-saytlarini yarating!
+                        </p>
+
+                        <p class="header__text header__text1">
+                            Zaffa Academy bilan HTML, CSS va JavaScriptni tez va samarali o'zlashtiring. Hozir
+                            ro'yxatdan o'ting va birinchi qadamni qo'ying.
+                        </p>
+                        <div class="header__line1"></div>
+                    </div>
+                    <!-- Header - Texts -->
+
+                    <!-- Header - Block -->
+                    <div class="header__block">
+                        <div class="header__block-title">
+                            <h1>
+                                Kursga yozilish uchun anketani to'ldiring
+                            </h1>
+                        </div>
+
+                        <form>
+                            <!-- 1 - Block -->
+                            <div class="header__block-inputs d-flex justify-content-center align-items-center">
+                                <div class="d-flex flex-column">
+                                    <span>To'liq ism</span>
+                                    <input type="text" style="background: grey; cursor: pointer;" required>
+                                </div>
+                            </div>
+
+                            <!-- 2 - Block -->
+                            <div class="header__block-inputs d-flex justify-content-center align-items-center">
+                                <div class="d-flex flex-column">
+                                    <span>Telefon raqami</span>
+                                    <input type="tel" maxlength="13" style="background: grey; cursor: pointer;"
+                                        required>
+                                </div>
+                            </div>
+
+                            <!-- 3 - Block -->
+                            <div class="header__block-inputs d-flex justify-content-center align-items-center">
+                                <div class="d-flex flex-column">
+                                    <span>Guruh turi</span>
+                                    <select id="language" class="selectGroup"
+                                        style="background: grey; cursor: pointer;">
+                                        <option value="group">Guruh</option>
+                                        <option value="miniGroup">Mini-guruh</option>
+                                        <option value="individualGroup">Shaxsiy guruh</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="header__blocks d-flex justify-content-center align-items-center flex-column">
+                                <!-- Button trigger modal -->
+                                <button type="button" onclick="openAlert()" id="alert-danger-btn" class="button">
+                                    So'rov yuboring
+                                </button>
+
+                                <h2>
+                                    So'rov yuboring. Bizning ma'murlarimiz siz bilan 20-30 daqiqa ichida bog'lanishadi.
+                                </h2>
+                            </div>
+                        </form>
+                    </div>
+                    <!-- Header - Block -->
+                </div>
+                <!-- Header - Content -->
+            </header>
+            <!-- Header - END -->
+
+            <!-- THis is for img -->
+
+            <div class="ellipses container">
+                <div class="ellipse1"><img src="./img/Group 11.png" alt=""></div>
+                <div class="ellipse2"><img src="./img/Group 11.png" alt=""></div>
+                <div class="ellipse3"></div>
+                <div class="ellipse4"></div>
+                <div class="ellipse5"></div>
+                <div class="ellipse6"></div>
+            </div>
+
+            <!-- THis is for img -->
+
+            <!-- Main - START -->
+
+            <main>
+                <section
+                    class="main__content d-flex justify-content-center align-items-center flex-column mt-5 container mb-5">
+                    <div class="main__info animation-up">
+                        <h2 class="mt-5">
+                            Kurs davomida ko'rib chiqilgan mavzular
+                        </h2>
+                    </div>
+
+                    <ul class="tabs animation-up">
+                        <li class="active" rel="tab1">1 - 2 oy</li>
+                        <li rel="tab2">3 - 4 oy</li>
+                        <li rel="tab3">5 - 6 oy</li>
+                    </ul>
+                    <div class="tab_container animation-up">
+                        <!-- #tab1 -->
+                        <div class="tab">
+                            <h3 class="active tab_drawer_heading" rel="tab1">Tab 1</h3>
+                            <div id="tab1" class="tab_content">
+                                <div class="accordion">
+                                    <div class="accordion__block">
+                                        <img src="./img/html 1.png" alt="Word">
+                                        <h2 class="title__main text-white">HTML</h2><img src="./img/Group 16.png"
+                                            alt="Word" class="accordion__img">
+                                    </div>
+
+                                    <div class="accordion__txt">
+                                        <p>
+                                        <ul>
+                                            <li class="text-white">
+                                                HTML - bu brauzerda hujjatlarni ko'rsatish uchun standartlashtirilgan
+                                                belgilash tili. Biz uni veb-sahifaga matn, rasmlar, jadvallar va
+                                                videolarni joylashtirishni o'rganamiz.
+                                            </li>
+                                        </ul>
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="accordion">
+                                    <div class="accordion__block">
+                                        <img src="./img/css-3 1.png" alt="Word">
+                                        <h2 class="title__main text-white">CSS</h2><img src="./img/Group 16.png"
+                                            alt="Word" class="accordion__img">
+                                    </div>
+
+                                    <div class="accordion__txt">
+                                        <p>
+                                        <ul>
+                                            <li class="text-white">
+                                                CSS - bu veb-sahifa elementlarining ko'rinishi va dizaynini aniqlash
+                                                imkonini beruvchi uslublar jadvali tili. Biz sahifalarni qanday qilib
+                                                chiroyli va foydalanuvchilar uchun qulay qilishni o'rganamiz.
+                                            </li>
+                                        </ul>
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="accordion">
+                                    <div class="accordion__block">
+                                        <img src="./img/figma 1.png" alt="Word">
+                                        <h2 class="title__main text-white">Figma</h2><img src="./img/Group 16.png"
+                                            alt="Word" class="accordion__img">
+                                    </div>
+
+                                    <div class="accordion__txt">
+                                        <p>
+                                        <ul>
+                                            <li class="text-white">
+                                                Figma interfeyslar va prototiplar yaratish uchun onlayn vositadir. Biz
+                                                undan veb-sahifa va ilova maketlarini loyihalash uchun foydalanamiz.
+                                            </li>
+                                        </ul>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- #tab2 -->
+                        <div class="tab">
+                            <h3 class="tab_drawer_heading" rel="tab2">Tab 2</h3>
+                            <div id="tab2" class="tab_content">
+                                <div class="accordion">
+                                    <div class="accordion__block">
+                                        <img src="./img/scss.png" alt="Excel">
+                                        <h2 class="title__main text-white">Scss</h2><img src="./img/Group 16.png"
+                                            alt="Excel" class="accordion__img">
+                                    </div>
+
+                                    <div class="accordion__txt">
+                                        <p>
+                                        <ul>
+                                            <li class="text-white">
+                                                SCSS - bu o'zgaruvchilar, ichki qoidalar va miksinlar kabi kuchli
+                                                xususiyatlarni qo'shadigan CSS tilining kengaytmasi. Biz veb-sahifalar
+                                                uchun uslublar yaratish jarayonini tezlashtiradigan va
+                                                soddalashtiradigan yanada tartibli va qayta ishlatiladigan CSS kodini
+                                                yozish uchun SCSS dan qanday foydalanishni o'rganamiz.
+                                            </li>
+                                        </ul>
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="accordion">
+                                    <div class="accordion__block">
+                                        <img src="./img/Bootstrap.png" alt="Excel">
+                                        <h2 class="title__main text-white">Bootstrap</h2><img src="./img/Group 16.png"
+                                            alt="Excel" class="accordion__img">
+                                    </div>
+
+                                    <div class="accordion__txt">
+                                        <p>
+                                        <ul>
+                                            <li class="text-white">
+                                                Bootstrap - bu sizga tezkor ravishda moslashuvchan veb-sahifalar
+                                                yaratish imkonini beruvchi mashhur CSS freymvorki. Biz ishlab chiqishni
+                                                tezlashtirish uchun tayyor komponentlardan qanday foydalanishni
+                                                o'rganamiz.
+                                            </li>
+                                        </ul>
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="accordion">
+                                    <div class="accordion__block">
+                                        <img src="./img/git.png" alt="Excel">
+                                        <h2 class="title__main text-white">GIT</h2><img src="./img/Group 16.png"
+                                            alt="Excel" class="accordion__img">
+                                    </div>
+
+                                    <div class="accordion__txt">
+                                        <p>
+                                        <ul>
+                                            <li class="text-white">
+                                                Git - bu koddagi o'zgarishlarni kuzatishga yordam beradigan versiyani
+                                                boshqarish tizimi. Biz filiallar, commitlar va birlashtirish
+                                                o'zgarishlari bilan qanday ishlashni o'rganamiz.
+                                            </li>
+                                        </ul>
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="accordion">
+                                    <div class="accordion__block">
+                                        <img src="./img/github.png" alt="Excel">
+                                        <h2 class="title__main text-white">GIT HUB</h2><img src="./img/Group 16.png"
+                                            alt="Excel" class="accordion__img">
+                                    </div>
+
+                                    <div class="accordion__txt">
+                                        <p>
+                                        <ul>
+                                            <li class="text-white">
+                                                GitHub - bu Git yordamida loyihalarni saqlash va ular ustida hamkorlik
+                                                qilish uchun platforma. Biz GitHubda loyihalarni qanday joylashtirish va
+                                                boshqarishni o'rganamiz.
+                                            </li>
+                                        </ul>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- #tab3 -->
+                        <div class="tab">
+                            <h3 class="tab_drawer_heading" rel="tab3">Tab 3</h3>
+                            <div id="tab3" class="tab_content">
+                                <div class="accordion">
+                                    <div class="accordion__block">
+                                        <img src="./img/JS.png" alt="PowerPoint">
+                                        <h2 class="accordion__point title__main text-white">JAVASCRIPT</h2><img
+                                            src="./img/Group 16.png" alt="PowerPoint" class="accordion__img">
+                                    </div>
+
+                                    <div class="accordion__txt">
+                                        <p>
+                                        <ul>
+                                            <li class="text-white">
+                                                JavaScript - bu veb-sahifalarda interaktiv elementlar yaratish imkonini
+                                                beruvchi dasturlash tili. Veb-saytlaringizga dinamizm qo'shish uchun biz
+                                                o'zgaruvchilar, funksiyalar va hodisalar kabi asosiy tushunchalarni
+                                                o'rganamiz.
+                                            </li>
+                                        </ul>
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="accordion">
+                                    <div class="accordion__block">
+                                        <img src="./img/jQuery.png" alt="PowerPoint" width="43px" height="43px">
+                                        <h2 class="accordion__point title__main text-white">Jquery</h2><img
+                                            src="./img/Group 16.png" alt="PowerPoint" class="accordion__img">
+                                    </div>
+
+                                    <div class="accordion__txt">
+                                        <p>
+                                        <ul>
+                                            <li class="text-white">
+                                                jQuery - bu kodlashni soddalashtiradigan va brauzerlararo moslikni
+                                                yaxshilaydigan JavaScript kutubxonasi. Biz jQuery yordamida elementlarni
+                                                tanlash, ularga hodisalarni biriktirish va dinamik sahifalar yaratishni
+                                                o'rganamiz.
+                                            </li>
+                                        </ul>
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="accordion">
+                                    <div class="accordion__block">
+                                        <img src="./img/jQuery.png" alt="PowerPoint" width="43px" height="43px">
+                                        <h2 class="accordion__point title__main text-white">Jquery data table</h2><img
+                                            src="./img/Group 16.png" alt="PowerPoint" class="accordion__img">
+                                    </div>
+
+                                    <div class="accordion__txt">
+                                        <p>
+                                        <ul>
+                                            <li class="text-white">
+                                                jQuery DataTables - HTML jadvallarini boshqarishni soddalashtirish uchun
+                                                kuchli plagindir. Biz ushbu plagindan jadvallarga qidiruv, saralash va
+                                                sahifalash funksiyalarini qo'shish uchun qanday foydalanishni
+                                                o'rganamiz.
+                                            </li>
+                                        </ul>
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="accordion">
+                                    <div class="accordion__block">
+                                        <img src="./img/gsap.png" alt="PowerPoint" width="43px" height="43px">
+                                        <h2 class="accordion__point title__main text-white">Gsap</h2><img
+                                            src="./img/Group 16.png" alt="PowerPoint" class="accordion__img">
+                                    </div>
+
+                                    <div class="accordion__txt">
+                                        <p>
+                                        <ul>
+                                            <li class="text-white">
+                                                GSAP veb-sahifalarda ravon va murakkab animatsiyalar yaratish uchun
+                                                kuchli kutubxonadir. Biz elementlarni qanday jonlantirishni, vaqt
+                                                jadvallari bilan ishlashni va interaktiv effektlarni qo'shishni
+                                                o'rganamiz.
+                                            </li>
+                                        </ul>
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="accordion">
+                                    <div class="accordion__block">
+                                        <img src="./img/chart_JS.jpg" alt="PowerPoint" width="43px" height="43px">
+                                        <h2 class="accordion__point title__main text-white">Chart js</h2><img
+                                            src="./img/Group 16.png" alt="PowerPoint" class="accordion__img">
+                                    </div>
+
+                                    <div class="accordion__txt">
+                                        <p>
+                                        <ul>
+                                            <li class="text-white">
+                                                Chart.js interaktiv grafiklar va diagrammalar yaratish uchun foydalanish
+                                                oson bo'lgan kutubxonadir. Biz Chart.js dan ma'lumotlarni vizualizatsiya
+                                                qilish va chiziqli, doira shaklidagi va ustunli diagrammalar kabi turli
+                                                xil diagramma turlarini sozlash uchun qanday foydalanishni o'rganamiz.
+                                            </li>
+                                        </ul>
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="accordion">
+                                    <div class="accordion__block">
+                                        <img src="./img/codepen_logo.jpg" alt="PowerPoint" width="43px" height="43px">
+                                        <h2 class="accordion__point title__main text-white">Codepen ui</h2><img
+                                            src="./img/Group 16.png" alt="PowerPoint" class="accordion__img">
+                                    </div>
+
+                                    <div class="accordion__txt">
+                                        <p>
+                                        <ul>
+                                            <li class="text-white">
+                                                CodePen - bu front-end dasturchilari uchun mashhur platforma bo'lib, u
+                                                yerda siz loyihalaringizni tezda yaratishingiz, sinab ko'rishingiz va
+                                                ulashishingiz mumkin. Biz CodePen interfeysini o'rganamiz va
+                                                veb-yechimlarni namoyish etish va ishlab chiqish uchun undan qanday
+                                                samarali foydalanishni o'rganamiz.
+                                            </li>
+                                        </ul>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- .tab_container -->
+                </section>
+            </main>
+
+            <div id="alert" class="alert">
+                <div class="alert-inner">
+                    <div class="alert-left">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                            class="alert-icon">
+                            <path fill-rule="evenodd"
+                                d="M2.25 12c0-5.385 4.365-9.75 9.75-9.75s9.75 4.365 9.75 9.75-4.365 9.75-9.75 9.75S2.25 17.385 2.25 12Zm8.706-1.442c1.146-.573 2.437.463 2.126 1.706l-.709 2.836.042-.02a.75.75 0 0 1 .67 1.34l-.04.022c-1.147.573-2.438-.463-2.127-1.706l.71-2.836-.042.02a.75.75 0 1 1-.671-1.34l.041-.022ZM12 9a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Z"
+                                clip-rule="evenodd" />
+                        </svg>
+                    </div>
+                    <div class="alert-body">
+                        <h4 class="alert-title">Muvaffaqiyatli!!!</h4>
+                        <div class="alert-text">
+                            <p>Ma'lumotlaringiz muvaffaqiyatli yuborildi, iltimos, javob kuting!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Main - END -->
+
+    <script src="./libs/gsap.min.js"></script>
+    <script src="./libs/ScrollTrigger.min.js"></script>
+    <script src="./libs/ScrollSmoother.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <script src="./js/main.js"></script>
+    <script src="libs/jquery.min.js"></script>
+    <script src="js/landing/landing.js"></script>
+</body>
+</html>
